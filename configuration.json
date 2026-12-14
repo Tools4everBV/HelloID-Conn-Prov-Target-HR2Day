@@ -31,16 +31,6 @@
     "type": "input"
   },
   {
-    "defaultValue": "",
-    "key": "UserName",
-    "templateOptions": {
-      "description": "The UserName to connect to the API ",
-      "label": "UserName",
-      "required": true
-    },
-    "type": "input"
-  },
-  {
     "defaultValue": "customerhello",
     "key": "requesterId",
     "templateOptions": {
