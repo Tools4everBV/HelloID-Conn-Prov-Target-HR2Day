@@ -97,7 +97,6 @@ try {
  
     $splatParams = @{
             grant_type    = 'client_credentials' 
-            username      = $actionContext.Configuration.UserName
             client_id     = $actionContext.Configuration.ClientID
             client_secret = $actionContext.Configuration.ClientSecret
         }
